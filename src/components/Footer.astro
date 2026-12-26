@@ -1,5 +1,7 @@
 ---
 import { Image } from 'astro:assets'
+import scixLogo from '/src/imgs/icons/SciX.png'
+import githubLogo from '/src/imgs/icons/github-icon.png'
 
 const logoSize=40 /* in pixels */
 ---
@@ -30,8 +32,8 @@ const logoSize=40 /* in pixels */
         target="_blank"
         >
             <Image 
-            src="/src/imgs/icons/SciX.svg" 
-            alt="github logo"
+            src={ scixLogo } 
+            alt="SciX logo"
             width={ logoSize }
             height={ logoSize }
             />
@@ -47,7 +49,7 @@ const logoSize=40 /* in pixels */
         target="_blank"
         >
             <Image 
-            src="/src/imgs/icons/github-icon.png" 
+            src={ githubLogo }
             alt="github logo"
             width={ logoSize }
             height={ logoSize }
