@@ -1,12 +1,12 @@
 ---
-import Base from "../layouts/Base.astro";
+import Base from "/src/layouts/Base.astro";
 import Image from "astro/components/Image.astro";
 import headshot from "/src/imgs/headshot.jpg"
 ---
 
-<Base>
+<Base title="Home">
 	<Image
-	src={headshot}
+	src={ headshot }
 	alt="A picture of Keyan"
 	width=250
 	style="float:right;margin-left:1rem;"
@@ -20,10 +20,10 @@ import headshot from "/src/imgs/headshot.jpg"
 	</p>
 	<h2>As a scientist,</h2>
 	<p>
-		I started my journey in the <a href="https://depts.washington.edu/premap/cohort-13-2017/gootkin-keyan/" target="_blank">Pre-Major in Astronomy Program</a> at the <a href="https://astro.washington.edu/" target="_blank">University of Washington Astronomy Department</a>. For my entire undergraduate journey I studied <a href="/TheScientist/stars/lbv.html" target="_blank">Luminous Blue Variables</a> under <a href="https://www.emlevesque.com" target="_blank">Professor Emily Levesque</a>.
+		I started my journey in the <a href="https://depts.washington.edu/premap/cohort-13-2017/gootkin-keyan/" target="_blank">Pre-Major in Astronomy Program</a> at the <a href="https://astro.washington.edu/" target="_blank">University of Washington Astronomy Department</a>. For my entire undergraduate journey I studied <a href="/science/stars/lbvs">Luminous Blue Variables</a> under <a href="https://www.emlevesque.com" target="_blank">Professor Emily Levesque</a>.
 	</p>
 	<p>
-		At the start of grad school I created a pipeline to automatically discover over 100,000 <a href="/TheScientist/stars/delta-scuti.html">δ-Scuti pulsators</a>.
+		At the start of grad school I created a pipeline to automatically discover over 100,000 <a href="/science/stars/delta-scuti">\(\delta\)-Scuti pulsators</a>.
 	</p>
 	<h2>As a man,</h2>
 	<p>

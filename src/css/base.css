@@ -66,12 +66,12 @@ main {
 }
 
 h1 {
-    font-size: 3rem;
+    font-size: 2.5rem;
     text-align: center;
     text-decoration: underline;
 }
 h2 {
-    font-size: 2.5rem;
+    font-size: 2.25rem;
     text-align: center;
     color: var(--acc1);
 }
@@ -82,17 +82,17 @@ h3 {
     color: var(--acc2);
 }
 h4 {
-    font-size: 1.5rem;
+    font-size: 1.75rem;
     color: var(--acc3);
 }
 h5 {
-    font-size: 1.25rem;
+    font-size: 1.5rem;
     color: var(--acc1);
 }
 /* because acc1 is the link hover color */
 h5 a:hover, h5 a:focus {color: var(--acc2)}
 h6 {
-    font-size: 1rem;
+    font-size: 1.25rem;
     text-decoration: underline;
 }
 
