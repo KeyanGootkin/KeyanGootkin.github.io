@@ -1,16 +1,32 @@
 ---
+import Base from "../layouts/Base.astro";
+import Image from "astro/components/Image.astro";
+import headshot from "/src/imgs/headshot.jpg"
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<Base>
+	<Image
+	src={headshot}
+	alt="A picture of Keyan"
+	width=250
+	style="float:right;margin-left:1rem;"
+	/>
+	<h1>Hi, I'm <em>Keyan</em>,</h1>
+	<p>
+		I'm an astrophysicist, currently a PhD candidate at the <a href="https://about.ifa.hawaii.edu" target="_blank">Institute for Astronomy</a> at the <a href="https://manoa.hawaii.edu" target="_blank">University of Hawaiʻi at Mānoa</a>.
+	</p>
+	<p>
+		I've loved space ever since I was old enough to stargaze, and studying the cosmos was my highest ambition for as long as I can remember. If you give me half a chance, I would love to share my passion with you :-)
+	</p>
+	<h2>As a scientist,</h2>
+	<p>
+		I started my journey in the <a href="https://depts.washington.edu/premap/cohort-13-2017/gootkin-keyan/" target="_blank">Pre-Major in Astronomy Program</a> at the <a href="https://astro.washington.edu/" target="_blank">University of Washington Astronomy Department</a>. For my entire undergraduate journey I studied <a href="/TheScientist/stars/lbv.html" target="_blank">Luminous Blue Variables</a> under <a href="https://www.emlevesque.com" target="_blank">Professor Emily Levesque</a>.
+	</p>
+	<p>
+		At the start of grad school I created a pipeline to automatically discover over 100,000 <a href="/TheScientist/stars/delta-scuti.html">δ-Scuti pulsators</a>.
+	</p>
+	<h2>As a man,</h2>
+	<p>
+		outside of the science I have devoted my career to, I love indulging my creative outlets.
+	</p>
+</Base>

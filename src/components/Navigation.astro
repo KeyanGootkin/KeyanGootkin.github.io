@@ -1,0 +1,50 @@
+---
+
+---
+<style>
+    nav {
+        display: grid;
+        grid-template-columns: 22rem 1fr;
+        margin-inline: 1rem;
+    }
+    h1 {
+        display: inline-block;
+        font-size: 3rem;
+        color: var(--fg);
+        text-decoration: underline;
+    }
+    h1 a {color:var(--fg)}
+    h1 a:hover, h1 a:focus {color:var(--acc1)}
+    ul {
+        /* display: inline-block; */
+        list-style-type: none;
+        font-size: 1.25rem;
+        text-align: right;
+        align-content: center;
+    }
+    li {
+        display: inline-block;
+        margin-left: 1rem;
+        border: 3px solid var(--fg);
+        padding: .2rem;
+        align-self: center;
+    }
+    li:hover, li:focus {
+        background: var(--acc1);
+        border: 3px solid var(--acc2)
+    }
+    a {
+    }
+    a:hover, a:focus {
+        color: var(--bg);
+    }
+</style>
+<nav>
+<h1><a href="/">Keyan Gootkin</a></h1>
+<ul>
+    <li><a href="/about/">The Man</a></li>
+    <li><a href="/science/">The Scientist</a></li>
+    <li><a href="/dnd/">The DM</a></li>
+</ul>
+</nav>
+<hr>

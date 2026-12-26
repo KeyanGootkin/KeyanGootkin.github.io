@@ -1,0 +1,57 @@
+---
+import { Image } from 'astro:assets'
+
+const logoSize=40 /* in pixels */
+---
+
+<style>
+    footer {
+        display: grid;
+        grid-template-columns: 2fr 1fr 2fr;
+        margin-top: 1rem;
+        clear: both;
+    }
+    hr {
+        margin-top: 1rem;
+        clear:both;
+    }
+    .logo-left {
+        text-align: right;}
+    .center-message {
+        text-align: center;
+    }
+</style>
+
+<hr>
+<footer>
+    <div class="logo-left">
+        <a
+        href="https://scixplorer.org/search?ads_compat=1&fq=%7B%21type%3Daqp+v%3D%24fq_database%7D&fq_database=%28database%3A%22astronomy%22+OR+database%3A%22physics%22%29&p=1&q=author%3A%22Keyan+Gootkin%22+property%3Arefereed&sort=date+desc&d=astrophysics"
+        target="_blank"
+        >
+            <Image 
+            src="/src/imgs/icons/SciX.svg" 
+            alt="github logo"
+            width={ logoSize }
+            height={ logoSize }
+            />
+        </a>
+    </div>
+    <div class="center-message">
+        <p>gootkin@hawaii.edu</p>
+        <p><small>built using astro/html and <strong><em>zero</em></strong> AI</small></p>
+    </div>
+    <div class="logo-right">
+        <a
+        href="https://github.com/KeyanGootkin/"
+        target="_blank"
+        >
+            <Image 
+            src="/src/imgs/icons/github-icon.png" 
+            alt="github logo"
+            width={ logoSize }
+            height={ logoSize }
+            />
+        </a>
+    </div>
+</footer>

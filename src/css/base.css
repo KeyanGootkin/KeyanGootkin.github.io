@@ -1,0 +1,116 @@
+/* 
+=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~
+css reset
+=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~
+*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg: black;
+    --fg: white;
+    --acc3: #B73779; 
+    --acc2: #FB8761;
+    --acc1: #FCFDBF;
+    --acc1-off: #fdecbf;
+}
+
+/* 
+=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~
+Fonts
+=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~
+*/
+/* Vicotr Mono */
+@font-face {
+    font-family: VictorMono;
+    src: url(../fonts/Victor-Mono/VictorMono-Regular.otf);
+}
+@font-face {
+    font-family: VictorMono;
+    src: url(../fonts/Victor-Mono/VictorMono-BoldItalic.otf);
+    font-style: italic;
+    font-weight: bold;
+}
+@font-face {
+    font-family: VictorMono;
+    src: url(../fonts/Victor-Mono/VictorMono-Bold.otf);
+    font-weight: bold;
+}
+@font-face {
+    font-family: VictorMono;
+    src: url(../fonts/Victor-Mono/VictorMono-Italic.otf);
+    font-style: italic;
+}
+/* Garamond */
+@font-face {
+    font-family: Garamond;
+    src: url(../fonts/EB-Garamond/EBGaramond12-Regular.ttf);
+}
+@font-face {
+    font-family: Garamond;
+    src: url(../fonts/EB-Garamond/EBGaramond12-Italic.ttf);
+    font-style:italic;
+}
+
+html {
+    font-family: VictorMono;
+    background-color: var(--bg);
+    color: var(--fg);
+}
+main {
+    margin-inline: 2rem;
+    margin-top: 1rem;
+}
+
+h1 {
+    font-size: 3rem;
+    text-align: center;
+    text-decoration: underline;
+}
+h2 {
+    font-size: 2.5rem;
+    text-align: center;
+    color: var(--acc1);
+}
+/* because acc1 is the link hover color */
+h2 a:hover, h2 a:focus {color: var(--acc2)}
+h3 {
+    font-size: 2rem;
+    color: var(--acc2);
+}
+h4 {
+    font-size: 1.5rem;
+    color: var(--acc3);
+}
+h5 {
+    font-size: 1.25rem;
+    color: var(--acc1);
+}
+/* because acc1 is the link hover color */
+h5 a:hover, h5 a:focus {color: var(--acc2)}
+h6 {
+    font-size: 1rem;
+    text-decoration: underline;
+}
+
+hr {
+    border: 5px double var(--fg);
+}
+
+a {
+    color: var(--acc1);
+    text-decoration: none;
+}
+a:visited {
+    color: var(--acc2)
+}
+a:hover, a:focus {
+    color: var(--acc1-off);
+    font-style: italic;
+}
+a:active {
+    color: var(--acc3);
+}
