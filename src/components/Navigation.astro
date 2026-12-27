@@ -38,6 +38,16 @@
     a:hover, a:focus {
         color: var(--bg);
     }
+
+    @media screen and (max-width: 750px) {
+        nav {
+            grid-template-columns: 1fr;
+            grid-template-rows: 1fr 1fr;
+        }
+        ul {
+            text-align: center;
+        }
+    }
 </style>
 <nav>
 <h1><a href="/">Keyan Gootkin</a></h1>
