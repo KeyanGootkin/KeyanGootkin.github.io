@@ -1,0 +1,54 @@
+---
+import Base from '/src/layouts/Base.astro'
+---
+
+<style>
+    article {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+    ul {
+        list-style-position: inside;
+    }
+    .left-col {
+
+    }
+    .middle-col {
+
+    }
+    .right-col {
+
+    }
+</style>
+
+<Base title="The Writer">
+    <p>
+        Although I'm not particularly good at it, or have all that much to share, I do enjoy writing. And as long as I'm posting things on the internet I guess I should put out the writing I worked the hardest on.
+    </p>
+    <article>
+        <!-- figure out how to collect and sort by tags -->
+        <div class="left-col">
+            <h2>Politics & Culture</h2>
+            <ul>
+                <li>a Theory of Non-Thermal Economics</li>
+                <li>The Yearning Tree</li>
+                <li>Astronomy of the Absurd</li>
+            </ul>
+        </div>
+        <div class="middle-col">
+            <h2>Fiction</h2>
+            <ul>
+                <li>Kiki & the Old Man</li>
+                <li>\(\eta\)2250</li>
+            </ul>
+        </div>
+        <div class="right-col">
+            <h2>Science</h2>
+            <ul>
+                <li>To Those Who See Us From Afar</li>
+                <li>Pluto is a <span style="text-decoration:line-through;color:var(--acc3)">Woman</span>Planet</li>
+                <li>Stop Dreaming of Warp Drives</li>
+            </ul>
+        </div>
+    </article>
+</Base>
