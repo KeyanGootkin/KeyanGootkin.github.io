@@ -1,0 +1,40 @@
+    :root {
+        --bg: hsl(264, 41%, 12%);
+        --acc1: hsl(191, 84%, 71%);
+        --acc1-off: hsl(212, 84%, 71%);
+        --acc3: hsl(200, 84%, 71%)
+    }
+    html {
+        font-family: Garamond
+    }
+    body {
+        font-size: 1.5rem;
+    }
+    h1 {
+        font-size: 3rem;
+    }
+    h2 {
+        font-size: 2.5rem;
+    }
+    h3 {
+        font-size: 2.25rem;
+    }
+    h4 {
+        font-size: 2rem;
+    }
+
+    .cosmos {
+
+    }
+    .spiritus {
+
+    }
+    .magus {
+
+    }
+    .technica {
+
+    }
+    .historia {
+
+    }
