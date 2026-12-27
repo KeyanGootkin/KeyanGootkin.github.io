@@ -3,5 +3,8 @@ import { defineConfig } from 'astro/config';
 
 // https://astro.build/config
 export default defineConfig({
-    site: 'https://keyangootkin.com'
+    site: 'https://keyangootkin.com',
+    image: {
+    remotePatterns: [{ protocol: "https" }],
+    }
 });

@@ -1,7 +1,24 @@
 ---
 import Base from '/src/layouts/Base.astro'
+import Image from 'astro/components/Image.astro';
+// import xkdxInternetFriends from url('https://imgs.xkcd.com/comics/internet_friends.png');
+// https://imgs.xkcd.com/comics/internet_friends.png'
 ---
 
 <Base title="AI Policy">
     <h1>AI Policy</h1>
+    <p>
+        It is important to me that when you visit my little corner of the internet that you know that whatever you find here is <em>my fault</em>. That means that there will be errors, things won't line up right, and sometimes I will leave filler text or none at all. I am an astrophysicist, not a front-end web dev. <em>Technically speaking</em>, this will not be the most flashy or functional personal website you see.
+    </p>
+    <p>
+        But, this also means that you can trust that anything uploaded to this website is 100% (as much as anything is) a thought that I had. The slop on this website is <em>my</em> slop, and I hope that you can appreciate that. More than anything else I think that the internet is losing its humanity, but here I am communicating to you. No LLM can scrap my meaning from this site, only the 1s and 0s. You and I are much much more than that.
+    </p>
+    <h2>XKCD: Internet Friends</h2>
+    <Image
+    src = 'https://imgs.xkcd.com/comics/internet_friends.png'
+    alt = "XKCD's Internet Friends comic"
+    width = 740
+    height = 12433
+    style = "display:block;margin-inline:auto;"
+    />
 </Base>
