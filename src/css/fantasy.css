@@ -1,8 +1,8 @@
     :root {
         --bg: hsl(264, 41%, 12%);
-        --acc1: hsl(191, 84%, 71%);
+        --acc1: hsl(200, 84%, 71%);
         --acc1-off: hsl(212, 84%, 71%);
-        --acc3: hsl(200, 84%, 71%)
+        --acc3: hsl(300, 84%, 71%)
     }
     html {
         font-family: Garamond
