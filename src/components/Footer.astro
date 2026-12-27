@@ -3,7 +3,7 @@ import { Image } from 'astro:assets'
 import scixLogo from '/src/imgs/icons/SciX.png'
 import githubLogo from '/src/imgs/icons/github-icon.png'
 
-const logoSize=40 /* in pixels */
+const logoSize=50 /* in pixels */
 ---
 
 <style>
@@ -27,7 +27,8 @@ const logoSize=40 /* in pixels */
         text-align: right;}
     .center-message {
         text-align: center;
-        margin-inline: 1rem;
+        margin-left: 1rem;
+        margin-right: 2rem;
     }
 </style>
 
@@ -42,7 +43,6 @@ const logoSize=40 /* in pixels */
             src={ scixLogo } 
             alt="SciX logo"
             width={ logoSize }
-            height={ logoSize }
             />
         </a>
     </div>
@@ -59,7 +59,6 @@ const logoSize=40 /* in pixels */
             src={ githubLogo }
             alt="github logo"
             width={ logoSize }
-            height={ logoSize }
             />
         </a>
     </div>
